@@ -1,0 +1,14 @@
+{
+  "name": "ai-kit-personal",
+  "owner": { "name": "m-gl" },
+  "metadata": {
+    "description": "Personal skills, agents and tools shared across all my devices and AI tools."
+  },
+  "plugins": [
+    {
+      "name": "personal-general",
+      "source": "./plugins/personal-general",
+      "description": "Catch-all personal plugin: skills that don't (yet) deserve their own plugin."
+    }
+  ]
+}
